@@ -5,7 +5,7 @@
     <description>Recent content in Feature Announcements on Online survey data analysis</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>2026-11-02T16:49:59+00:00</lastBuildDate>
+    <lastBuildDate>2026-11-04T14:52:48+00:00</lastBuildDate>
     
         <atom:link href="//crunch.io/dev/features/index.xml" rel="self" type="application/rss+xml" />
     
@@ -47,10 +47,10 @@
     
     <item>
       <title>Introducing a new analysis experience in Crunch</title>
-      <link>//crunch.io/dev/features/coming-soon-analyze-mode-in-crunch/</link>
+      <link>//crunch.io/dev/features/a-new-analysis-experience-in-crunch/</link>
       <pubDate>2026-10-28T10:30:00+00:00</pubDate>
       
-      <guid>//crunch.io/dev/features/coming-soon-analyze-mode-in-crunch/</guid>
+      <guid>//crunch.io/dev/features/a-new-analysis-experience-in-crunch/</guid>
       <labsOnly>false</labsOnly>
       <noProfiles>true</noProfiles>
       <noYougov>false</noYougov>
