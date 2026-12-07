@@ -1,6 +1,6 @@
 +++
 _schema = "feature_yaml"
-date = 2026-12-07T12:32:00Z
+date = 2026-12-07T00:00:00Z
 publishdate = ""
 draft = false
 title = "Turn open ends into insight: Coding Open Ends in Crunch"
