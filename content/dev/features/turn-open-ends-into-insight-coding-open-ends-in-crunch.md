@@ -1,6 +1,6 @@
 +++
 _schema = "feature_yaml"
-date = 2026-10-29T12:32:29Z
+date = 2026-12-07T12:32:00Z
 publishdate = ""
 draft = false
 title = "Turn open ends into insight: Coding Open Ends in Crunch"
@@ -10,7 +10,7 @@ weight = 20
 tags = [ "open ends", "coding text variables", "verbatim" ]
 categories = [ "feature" ]
 images = [ "https://crunch.io/img/logo-1200x630.png" ]
-labs_only = true
+labs_only = false
 no_profiles = true
 no_yougov = false
 +++
@@ -38,7 +38,7 @@ Review the results, refine the categories as needed, and save. The coded variabl
 
 ## Try it out today
 
-Coding Open Ends is now in [early access](https://help.crunch.io/hc/en-us/articles/360040465331-How-to-enable-early-access) for Editors. For full details of this new feature, see the [help center](https://help.crunch.io/hc/en-us/articles/49912670961677-Categorizing-Open-Ends).
+For full details of this new feature, see the [help center](https://help.crunch.io/hc/en-us/articles/49912670961677-Categorizing-Open-Ends).
 
 ## Your feedback matters
 
