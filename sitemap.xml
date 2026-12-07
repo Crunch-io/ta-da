@@ -53,9 +53,6 @@
     <loc>//crunch.io/dev/features/a-new-analysis-experience-in-crunch/</loc>
     <lastmod>2026-10-28T10:30:00+00:00</lastmod>
   </url><url>
-    <loc>//crunch.io/dev/features/new-way-to-explore-data/</loc>
-    <lastmod>2026-05-11T07:00:00+00:00</lastmod>
-  </url><url>
     <loc>//crunch.io/dev/features/a-smarter-way-to-explore-your-data-crunch-ai-agent/</loc>
     <lastmod>2026-05-07T11:25:00+00:00</lastmod>
   </url><url>
@@ -356,15 +353,6 @@
     <loc>//crunch.io/release-notes/release-2026-04/</loc>
     <lastmod>2026-05-13T13:46:10+00:00</lastmod>
   </url><url>
-    <loc>//crunch.io/tags/crunch/</loc>
-    <lastmod>2026-05-11T07:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//crunch.io/tags/datasets/</loc>
-    <lastmod>2026-05-11T07:00:00+00:00</lastmod>
-  </url><url>
-    <loc>//crunch.io/tags/toplines/</loc>
-    <lastmod>2026-05-11T07:00:00+00:00</lastmod>
-  </url><url>
     <loc>//crunch.io/ai-agent/</loc>
     <lastmod>2026-05-08T15:42:25+01:00</lastmod>
   </url><url>
@@ -372,6 +360,9 @@
     <lastmod>2026-05-07T11:25:00+00:00</lastmod>
   </url><url>
     <loc>//crunch.io/tags/artificial-intelligence/</loc>
+    <lastmod>2026-05-07T11:25:00+00:00</lastmod>
+  </url><url>
+    <loc>//crunch.io/tags/crunch/</loc>
     <lastmod>2026-05-07T11:25:00+00:00</lastmod>
   </url><url>
     <loc>//crunch.io/tags/smart-insights/</loc>
@@ -400,6 +391,9 @@
   </url><url>
     <loc>//crunch.io/release-notes/2025-12-02/</loc>
     <lastmod>2025-12-02T10:00:00-07:00</lastmod>
+  </url><url>
+    <loc>//crunch.io/tags/datasets/</loc>
+    <lastmod>2025-11-19T09:46:04+00:00</lastmod>
   </url><url>
     <loc>//crunch.io/tags/search/</loc>
     <lastmod>2025-11-19T09:46:04+00:00</lastmod>

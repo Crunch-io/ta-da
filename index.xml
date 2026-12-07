@@ -72,13 +72,6 @@
       <description>&lt;p&gt;This new analysis experience will bring Tables &amp;amp; Graphs and Multitables functionality together in a single, unified workspace. Instead of switching between separate tabs, you&amp;rsquo;ll find everything you need to build your analysis in one place.&lt;/p&gt;&#xA;&lt;h2 id=&#34;whats-new&#34;&gt;What’s new?&lt;/h2&gt;&#xA;&lt;p&gt;Analysis in Crunch was split across two modes: &lt;strong&gt;Tables &amp;amp; Graphs&lt;/strong&gt; for building bivariate tables and charts, and &lt;strong&gt;Multitables&lt;/strong&gt; for building multivariate tables and tab books. &lt;strong&gt;This new Analysis experience&lt;/strong&gt; combines Tables &amp;amp; Graphs and Multitables into a single, streamlined workflow.&lt;/p&gt;</description>
     </item>
     <item>
-      <title>A new way to explore your data</title>
-      <link>//crunch.io/dev/features/new-way-to-explore-data/</link>
-      <pubDate>Mon, 11 May 2026 07:00:00 +0000</pubDate>
-      <guid>//crunch.io/dev/features/new-way-to-explore-data/</guid>
-      <description>&lt;p&gt;We have reimagined the Variable Summaries experience for Crunch users. Now called &lt;strong&gt;Explore&lt;/strong&gt;, this new experience is the primary way to discover and navigate your data.&lt;/p&gt;&#xA;&lt;h2 id=&#34;reimagined-variable-summaries&#34;&gt;Reimagined variable summaries&lt;/h2&gt;&#xA;&lt;p&gt;The Explore view tab features a vertical scrolling layout, smoother variable navigation, and clearer labels for folders and variables. These enhancements are designed to help you discover insights faster and navigate even the most complex datasets seamlessly, significantly reducing your time to find valuable information.&lt;/p&gt;</description>
-    </item>
-    <item>
       <title>A smarter way to explore your data: Crunch AI Agent </title>
       <link>//crunch.io/dev/features/a-smarter-way-to-explore-your-data-crunch-ai-agent/</link>
       <pubDate>Thu, 07 May 2026 11:25:00 +0000</pubDate>
