@@ -1,10 +1,10 @@
 +++
 _schema = "feature_yaml"
-date = 2026-12-07T04:00:00Z
+date = 2026-12-07T04:51:00Z
 publishdate = ""
 draft = false
 title = "Turn open ends into insight: Coding Open Ends in Crunch"
-description = "Open-ended questions often tell you the most, but coding them by hand is slow. Now, you can turn open text variables into categories in a few clicks, without leaving Crunch. "
+description = "Open-ended questions often tell you the most, but coding them by hand is slow. Now, you can turn open text variables into categories in a few clicks, without leaving Crunch."
 news_description = "Open-ended questions often tell you the most, but coding them by hand is slow. Now, you can turn open text variables into categories in a few clicks, without leaving Crunch. "
 weight = 20
 tags = [ "open ends", "coding text variables", "verbatim", "categorize" ]
