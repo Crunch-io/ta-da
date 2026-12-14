@@ -16,7 +16,7 @@ images = [ "https://crunch.io/img/logo-1200x630.png" ]
 * Restored support for text variables in Analyze.
 * Added confirmation message when moving a folder with 20 or more datasets to another folder.
 
-### Crunch Automation
+### **Crunch Automation**
 
 New helpdesk articles to support coding text variables:
 
